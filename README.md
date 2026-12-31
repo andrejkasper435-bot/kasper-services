@@ -1,2 +1,21 @@
-# kasper-services
-Вертикальные Reels/Shorts, карточки WB/Ozon, озвучка, лендинги — Каспер, Андрей
+# Каспер — услуги: вертикальные ролики, карточки WB/Ozon, лендинги
+
+- Вертикальный ролик Reels/Shorts/TikTok — от 1 400 ₽, срок 1–2 дня
+- Пакеты: 4 ролика — 5 000 ₽, 8 роликов — 9 500 ₽, 12 роликов — 13 500 ₽
+- Карточка товара WB/Ozon — 2 900 ₽
+- Слайд AI-инфографика — от 1 900 ₽
+- Видео-обложка 9:16 — 3 400 ₽
+- Озвучка и субтитры — от 1 900 ₽
+- Лендинг под заказ — от 9 900 ₽
+
+Портфолио: https://kasper-vercel.vercel.app/primery/
+Сайт: https://kasper-vercel.vercel.app/
+Сайт-визитка: https://andrejkasper435-bot.github.io/kasper-services/
+
+Бесплатные приложения (APK):
+- Картограф НПД: https://fcn-tracker-495.spru.run/dl?app=kartograf&sub1=github
+- НПД: https://fcn-tracker-495.spru.run/dl?app=npd&sub1=github
+- Telegram Mini: https://fcn-tracker-495.spru.run/dl?app=tgmini&sub1=github
+- Видео: https://fcn-tracker-495.spru.run/dl?app=video&sub1=github
+- Reels: https://fcn-tracker-495.spru.run/dl?app=reels&sub1=github
+- Презентация: https://fcn-tracker-495.spru.run/dl?app=deck&sub1=github
